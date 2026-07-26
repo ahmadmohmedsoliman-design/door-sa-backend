@@ -1,0 +1,9 @@
+node_modules
+.env
+uploads/*
+!uploads/profiles
+!uploads/products
+!uploads/companies
+!uploads/tenders
+.DS_Store
+npm-debug.log*
